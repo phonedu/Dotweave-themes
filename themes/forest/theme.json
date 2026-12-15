@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "forest",
+  "name": "森林",
+  "base": "dark",
+  "description": "深松绿与苔藓高光，柔和低饱和的林地工作台。",
+  "author": {
+    "name": "Dotweave",
+    "url": "https://github.com/phonedu"
+  },
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "tags": [
+    "dark",
+    "green",
+    "nature"
+  ],
+  "colors": {
+    "surface-desk": "#07140F",
+    "surface-chrome": "#0D1F17",
+    "surface-panel": "#122A1F",
+    "surface-menu": "#18362A",
+    "surface-status": "#0D1F17",
+    "text-primary": "#F0F8F1",
+    "text-secondary": "#B8D3C1",
+    "text-tertiary": "#9FBFAE",
+    "text-disabled": "#71897C",
+    "on-brand": "#FFFFFF",
+    "line-hairline": "#FFFFFF1A",
+    "line-soft": "#FFFFFF21",
+    "focus": "#8FE3AE",
+    "brand": "#5FD08A",
+    "brand-fill": "#1E7A4C",
+    "brand-text": "#8FE3AE",
+    "status-success": "#63D98B",
+    "status-warning": "#F0B454",
+    "status-danger": "#FF6F66",
+    "status-danger-fill": "#B3261E",
+    "status-danger-text": "#FFA49B",
+    "status-info": "#7CD8D0",
+    "state-hover": "#FFFFFF1F",
+    "state-active": "#FFFFFF30",
+    "state-selected": "#5FD08A2E",
+    "state-disabled": "#FFFFFF0F",
+    "checker-a": "#0B1D15",
+    "checker-b": "#10261C",
+    "canvas-grid": "#FFFFFF12",
+    "canvas-edge": "#FFFFFF2E",
+    "select-ink": "#FFFFFF",
+    "select-ink-alt": "#07140F",
+    "cursor-ink": "#0000008C",
+    "onion-prev": "#FF6F66",
+    "onion-next": "#7CD8D0",
+    "guide": "#5FD08A99"
+  },
+  "options": {
+    "shadowStrength": 1,
+    "blur": 20,
+    "panelAlpha": 0.9,
+    "lineStrength": 0.18
+  }
+}

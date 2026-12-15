@@ -1,0 +1,12 @@
+{
+  "name": "dotweave-themes",
+  "private": true,
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "description": "Theme repository for Dotweave (点织)",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build:index": "node scripts/build-index.mjs",
+    "check": "node scripts/validate.mjs"
+  }
+}

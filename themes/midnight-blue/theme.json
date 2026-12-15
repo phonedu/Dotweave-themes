@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "midnight-blue",
+  "name": "午夜蓝",
+  "base": "dark",
+  "description": "深海军蓝底与冷蓝高光，夜间画像素安静不刺眼。",
+  "author": {
+    "name": "Dotweave",
+    "url": "https://github.com/phonedu"
+  },
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "tags": [
+    "dark",
+    "blue",
+    "night"
+  ],
+  "colors": {
+    "surface-desk": "#0A1220",
+    "surface-chrome": "#101B2E",
+    "surface-panel": "#15233A",
+    "surface-menu": "#1B2C47",
+    "surface-status": "#101B2E",
+    "text-primary": "#F2F6FF",
+    "text-secondary": "#B7C6E0",
+    "text-tertiary": "#9FB0CC",
+    "text-disabled": "#71809A",
+    "on-brand": "#FFFFFF",
+    "line-hairline": "#FFFFFF1A",
+    "line-soft": "#FFFFFF21",
+    "focus": "#8CC4FF",
+    "brand": "#4C9AFF",
+    "brand-fill": "#1E6FE0",
+    "brand-text": "#8CC4FF",
+    "status-success": "#4ED17A",
+    "status-warning": "#F2B14C",
+    "status-danger": "#FF6B60",
+    "status-danger-fill": "#C22A22",
+    "status-danger-text": "#FFA39A",
+    "status-info": "#7CC7FF",
+    "state-hover": "#FFFFFF1F",
+    "state-active": "#FFFFFF30",
+    "state-selected": "#4C9AFF2E",
+    "state-disabled": "#FFFFFF0F",
+    "checker-a": "#0F1A2C",
+    "checker-b": "#142238",
+    "canvas-grid": "#FFFFFF12",
+    "canvas-edge": "#FFFFFF2E",
+    "select-ink": "#FFFFFF",
+    "select-ink-alt": "#0A1220",
+    "cursor-ink": "#0000008C",
+    "onion-prev": "#FF6B60",
+    "onion-next": "#7CC7FF",
+    "guide": "#4C9AFF99"
+  },
+  "options": {
+    "shadowStrength": 1,
+    "blur": 20,
+    "panelAlpha": 0.9,
+    "lineStrength": 0.18
+  }
+}

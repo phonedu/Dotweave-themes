@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "steamwave",
+  "name": "蒸汽波",
+  "base": "dark",
+  "description": "深紫夜色配霓虹粉与青蓝，复古电子屏幕的失重感。",
+  "author": {
+    "name": "Dotweave",
+    "url": "https://github.com/phonedu"
+  },
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "tags": [
+    "dark",
+    "neon",
+    "purple"
+  ],
+  "colors": {
+    "surface-desk": "#140A24",
+    "surface-chrome": "#1D1033",
+    "surface-panel": "#251545",
+    "surface-menu": "#2D1A54",
+    "surface-status": "#1D1033",
+    "text-primary": "#F8F0FF",
+    "text-secondary": "#D9C2F5",
+    "text-tertiary": "#C2A6E8",
+    "text-disabled": "#8E78B0",
+    "on-brand": "#FFFFFF",
+    "line-hairline": "#FFFFFF1F",
+    "line-soft": "#FFFFFF29",
+    "focus": "#FF9CE0",
+    "brand": "#FF5CC8",
+    "brand-fill": "#A81E88",
+    "brand-text": "#FF9CE0",
+    "status-success": "#5CE0B8",
+    "status-warning": "#FFC857",
+    "status-danger": "#FF6B8B",
+    "status-danger-fill": "#B31245",
+    "status-danger-text": "#FF9DB5",
+    "status-info": "#6FD8FF",
+    "state-hover": "#FFFFFF1F",
+    "state-active": "#FFFFFF30",
+    "state-selected": "#FF5CC82E",
+    "state-disabled": "#FFFFFF0F",
+    "checker-a": "#1B0E33",
+    "checker-b": "#241343",
+    "canvas-grid": "#FFFFFF14",
+    "canvas-edge": "#FFFFFF33",
+    "select-ink": "#FFFFFF",
+    "select-ink-alt": "#140A24",
+    "cursor-ink": "#0000008C",
+    "onion-prev": "#FF6B8B",
+    "onion-next": "#6FD8FF",
+    "guide": "#FF5CC899"
+  },
+  "options": {
+    "shadowStrength": 1,
+    "blur": 22,
+    "panelAlpha": 0.9,
+    "lineStrength": 0.18
+  }
+}

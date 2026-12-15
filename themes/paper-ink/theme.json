@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-ink",
+  "name": "纸墨",
+  "base": "light",
+  "description": "暖白纸面配深褐墨字与赭红按钮，适合长时间阅读与线稿。",
+  "author": {
+    "name": "Dotweave",
+    "url": "https://github.com/phonedu"
+  },
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "tags": [
+    "paper",
+    "light",
+    "warm"
+  ],
+  "colors": {
+    "surface-desk": "#E8E0D0",
+    "surface-chrome": "#F3EDDF",
+    "surface-panel": "#FBF7EE",
+    "surface-menu": "#FFFDF8",
+    "surface-status": "#F3EDDF",
+    "text-primary": "#241B12",
+    "text-secondary": "#4A3E32",
+    "text-tertiary": "#5B4C3D",
+    "text-disabled": "#8A7D6C",
+    "on-brand": "#FFFFFF",
+    "line-hairline": "#241B1229",
+    "line-soft": "#241B1233",
+    "focus": "#9A3412",
+    "brand": "#B45309",
+    "brand-fill": "#9A3412",
+    "brand-text": "#8A2C0D",
+    "status-success": "#1F6B36",
+    "status-warning": "#7A4A00",
+    "status-danger": "#B3261E",
+    "status-danger-fill": "#A61B14",
+    "status-danger-text": "#8F1D16",
+    "status-info": "#1D4ED8",
+    "state-hover": "#241B1214",
+    "state-active": "#241B121F",
+    "state-selected": "#9A341229",
+    "state-disabled": "#241B120D",
+    "checker-a": "#FFFFFF",
+    "checker-b": "#EFE8DA",
+    "canvas-grid": "#0000001A",
+    "canvas-edge": "#00000040",
+    "select-ink": "#000000",
+    "select-ink-alt": "#FFFFFF",
+    "cursor-ink": "#0000008C",
+    "onion-prev": "#B3261E",
+    "onion-next": "#1D4ED8",
+    "guide": "#9A34128C"
+  },
+  "options": {
+    "shadowStrength": 1,
+    "blur": 20,
+    "panelAlpha": 0.92,
+    "lineStrength": 0.26
+  }
+}

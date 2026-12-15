@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "mono-slate",
+  "name": "单色石板",
+  "base": "light",
+  "description": "冷灰纸面与单一钴蓝强调，克制中性的工作台。",
+  "author": {
+    "name": "Dotweave",
+    "url": "https://github.com/phonedu"
+  },
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "tags": [
+    "light",
+    "slate",
+    "minimal"
+  ],
+  "colors": {
+    "surface-desk": "#E7E9EE",
+    "surface-chrome": "#F2F3F7",
+    "surface-panel": "#FAFBFD",
+    "surface-menu": "#FFFFFF",
+    "surface-status": "#F2F3F7",
+    "text-primary": "#16181D",
+    "text-secondary": "#444A56",
+    "text-tertiary": "#565D6B",
+    "text-disabled": "#8B919C",
+    "on-brand": "#FFFFFF",
+    "line-hairline": "#16181D24",
+    "line-soft": "#16181D2E",
+    "focus": "#1D4ED8",
+    "brand": "#2563EB",
+    "brand-fill": "#1D4ED8",
+    "brand-text": "#1D4ED8",
+    "status-success": "#1B6E30",
+    "status-warning": "#7A4A00",
+    "status-danger": "#B3261E",
+    "status-danger-fill": "#B3261E",
+    "status-danger-text": "#B3261E",
+    "status-info": "#1D4ED8",
+    "state-hover": "#16181D14",
+    "state-active": "#16181D1F",
+    "state-selected": "#1D4ED829",
+    "state-disabled": "#16181D0D",
+    "checker-a": "#FFFFFF",
+    "checker-b": "#E9ECF2",
+    "canvas-grid": "#0000001A",
+    "canvas-edge": "#00000040",
+    "select-ink": "#000000",
+    "select-ink-alt": "#FFFFFF",
+    "cursor-ink": "#0000008C",
+    "onion-prev": "#B3261E",
+    "onion-next": "#1D4ED8",
+    "guide": "#1D4ED88C"
+  },
+  "options": {
+    "shadowStrength": 1,
+    "blur": 20,
+    "panelAlpha": 0.92,
+    "lineStrength": 0.26
+  }
+}

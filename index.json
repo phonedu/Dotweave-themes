@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "forest",
+      "name": "森林",
+      "version": "1.0.0",
+      "base": "dark",
+      "description": "深松绿与苔藓高光，柔和低饱和的林地工作台。",
+      "author": {
+        "name": "Dotweave",
+        "url": "https://github.com/phonedu"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "dark",
+        "green",
+        "nature"
+      ],
+      "path": "themes/forest/theme.json",
+      "preview": "themes/forest/preview.png",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "midnight-blue",
+      "name": "午夜蓝",
+      "version": "1.0.0",
+      "base": "dark",
+      "description": "深海军蓝底与冷蓝高光，夜间画像素安静不刺眼。",
+      "author": {
+        "name": "Dotweave",
+        "url": "https://github.com/phonedu"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "dark",
+        "blue",
+        "night"
+      ],
+      "path": "themes/midnight-blue/theme.json",
+      "preview": "themes/midnight-blue/preview.png",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "mono-slate",
+      "name": "单色石板",
+      "version": "1.0.0",
+      "base": "light",
+      "description": "冷灰纸面与单一钴蓝强调，克制中性的工作台。",
+      "author": {
+        "name": "Dotweave",
+        "url": "https://github.com/phonedu"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "light",
+        "slate",
+        "minimal"
+      ],
+      "path": "themes/mono-slate/theme.json",
+      "preview": "themes/mono-slate/preview.png",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "paper-ink",
+      "name": "纸墨",
+      "version": "1.0.0",
+      "base": "light",
+      "description": "暖白纸面配深褐墨字与赭红按钮，适合长时间阅读与线稿。",
+      "author": {
+        "name": "Dotweave",
+        "url": "https://github.com/phonedu"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "paper",
+        "light",
+        "warm"
+      ],
+      "path": "themes/paper-ink/theme.json",
+      "preview": "themes/paper-ink/preview.png",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "retro-print",
+      "name": "复古印刷",
+      "version": "1.0.0",
+      "base": "hc",
+      "description": "暖纸墨色高对比：近黑纸背、米色正文与朱红强调，像旧式活版印刷。",
+      "author": {
+        "name": "Dotweave",
+        "url": "https://github.com/phonedu"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "retro",
+        "high-contrast",
+        "warm"
+      ],
+      "path": "themes/retro-print/theme.json",
+      "preview": "themes/retro-print/preview.png",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "steamwave",
+      "name": "蒸汽波",
+      "version": "1.0.0",
+      "base": "dark",
+      "description": "深紫夜色配霓虹粉与青蓝，复古电子屏幕的失重感。",
+      "author": {
+        "name": "Dotweave",
+        "url": "https://github.com/phonedu"
+      },
+      "license": "Apache-2.0",
+      "tags": [
+        "dark",
+        "neon",
+        "purple"
+      ],
+      "path": "themes/steamwave/theme.json",
+      "preview": "themes/steamwave/preview.png",
+      "updatedAt": "2026-12-15"
+    }
+  ]
+}

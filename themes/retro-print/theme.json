@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "retro-print",
+  "name": "复古印刷",
+  "base": "hc",
+  "description": "暖纸墨色高对比：近黑纸背、米色正文与朱红强调，像旧式活版印刷。",
+  "author": {
+    "name": "Dotweave",
+    "url": "https://github.com/phonedu"
+  },
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15",
+  "tags": [
+    "retro",
+    "high-contrast",
+    "warm"
+  ],
+  "colors": {
+    "surface-desk": "#0E0D0B",
+    "surface-chrome": "#16130F",
+    "surface-panel": "#1E1A15",
+    "surface-menu": "#26201A",
+    "surface-status": "#16130F",
+    "text-primary": "#F4EBDD",
+    "text-secondary": "#D6C9B6",
+    "text-tertiary": "#B8A78F",
+    "text-disabled": "#8B7D6B",
+    "on-brand": "#F4EBDD",
+    "line-hairline": "#F4EBDD47",
+    "line-soft": "#F4EBDD66",
+    "focus": "#F4EBDD",
+    "brand": "#E4572E",
+    "brand-fill": "#8F1B16",
+    "brand-text": "#F0A58A",
+    "status-success": "#9DBF5A",
+    "status-warning": "#E0A458",
+    "status-danger": "#E4572E",
+    "status-danger-fill": "#B3261E",
+    "status-danger-text": "#F0A58A",
+    "status-info": "#6FB7B0",
+    "state-hover": "#F4EBDD1F",
+    "state-active": "#F4EBDD33",
+    "state-selected": "#E4572E4D",
+    "state-disabled": "#F4EBDD0F",
+    "checker-a": "#191612",
+    "checker-b": "#221D18",
+    "canvas-grid": "#F4EBDD21",
+    "canvas-edge": "#F4EBDD73",
+    "select-ink": "#F4EBDD",
+    "select-ink-alt": "#0E0D0B",
+    "cursor-ink": "#000000A6",
+    "onion-prev": "#E4572E",
+    "onion-next": "#6FB7B0",
+    "guide": "#E4572ECC"
+  },
+  "options": {
+    "shadowStrength": 1,
+    "blur": 24,
+    "panelAlpha": 0.96,
+    "lineStrength": 0.58
+  }
+}
