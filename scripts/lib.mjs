@@ -176,9 +176,11 @@ function flattenOver(colorValue, backdropValue) {
   return hexOf({ ...over(base, backdrop), a: 1 });
 }
 
-export function contrastRatio(foreground, background) {
-  const bg = parseHex(background) || { r: 0, g: 0, b: 0, a: 1 };
-  const fg = parseHex(foreground) || { r: 0, g: 0, b: 0, a: 1 };
+export function contrastRatio(foreground, background, backdrop = "#000000") {
+  const base = parseHex(background) || { r: 0, g: 0, b: 0, a: 1 };
+  const behind = parseHex(backdrop) || { r: 0, g: 0, b: 0, a: 1 };
+  const bg = over(base, behind);
+  const fg = over(parseHex(foreground) || { r: 0, g: 0, b: 0, a: 1 }, bg);
   const l1 = luminance(fg);
   const l2 = luminance(bg);
   return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
@@ -209,7 +211,7 @@ export function contrastRows(theme) {
   const worst = (foreground) => {
     let result = { ratio: Infinity, label: "卡片" };
     for (const [label, background] of surfaces) {
-      const ratio = contrastRatio(foreground, background);
+      const ratio = contrastRatio(foreground, background, backdrop);
       if (ratio < result.ratio) result = { ratio, label };
     }
     return result;
@@ -219,7 +221,7 @@ export function contrastRows(theme) {
     return { key, label: `${label} / ${row.label}`, ratio: row.ratio, min, pass: row.ratio + 1e-9 >= min };
   };
   const filledRow = (key, label, foreground, background) => {
-    const ratio = contrastRatio(foreground, background);
+    const ratio = contrastRatio(foreground, background, backdrop);
     return { key, label, ratio, min: 4.5, pass: ratio + 1e-9 >= 4.5 };
   };
   const textMin = theme.base === "hc" ? 7 : 4.5;
@@ -241,12 +243,46 @@ export function contrastFailures(theme) {
 
 // ---------- repository model ----------
 
-export function themeDirs() {
+export function themeEntries() {
   if (!existsSync(THEMES_DIR)) return [];
   return readdirSync(THEMES_DIR, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory())
-    .map((entry) => entry.name)
-    .sort();
+    .map((entry) => {
+      const full = path.join(THEMES_DIR, entry.name);
+      const info = lstatSync(full);
+      return { name: entry.name, symlink: info.isSymbolicLink(), directory: info.isDirectory() };
+    })
+    .sort((a, b) => a.name.localeCompare(b.name));
+}
+
+export const RESERVED_IDS = new Set(["system", "dark", "light", "hc"]);
+
+export function validDateOnly(value) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!match) return false;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return date.getUTCFullYear() === year && date.getUTCMonth() === month - 1 && date.getUTCDate() === day;
+}
+
+/** Metadata rules the app also enforces (trimmed, unique tags, non-empty text fields). */
+export function metadataErrors(theme) {
+  const errors = [];
+  if (typeof theme?.description === "string" && !theme.description.trim()) errors.push("description must not be blank");
+  if (theme?.author && typeof theme.author === "object") {
+    if (typeof theme.author.name === "string" && !theme.author.name.trim()) errors.push("author.name must not be blank");
+  }
+  if (typeof theme?.license === "string" && !theme.license.trim()) errors.push("license must not be blank");
+  if (theme?.updatedAt != null && (typeof theme.updatedAt !== "string" || !validDateOnly(theme.updatedAt))) {
+    errors.push("updatedAt must be a real YYYY-MM-DD date");
+  }
+  if (Array.isArray(theme?.tags)) {
+    const normalized = theme.tags.map((tag) => (typeof tag === "string" ? tag.trim() : tag));
+    if (normalized.some((tag) => tag === "")) errors.push("tags must not be blank");
+    if (new Set(normalized).size !== normalized.length) errors.push("tags must be unique after trimming");
+  }
+  return errors;
 }
 
 export function buildIndexEntry(id, theme, hasPreview) {

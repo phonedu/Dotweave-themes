@@ -23,7 +23,7 @@
     "id": {
       "type": "string",
       "pattern": "^[a-z0-9][a-z0-9-]{0,47}$",
-      "description": "Stable lowercase slug. Upgrades change version/updatedAt and keep id; never bump id."
+      "description": "Stable lowercase slug. Upgrades change version/updatedAt and keep id; never bump id. Reserved: system/dark/light/hc and the custom-* prefix (validator-enforced)."
     },
     "name": {
       "type": "string",

@@ -44,7 +44,8 @@ npm run build:index   # 修改主题后重新生成 index.json
 - JSON 符合 [`schema/theme.schema.json`](schema/theme.schema.json)；颜色为 `#RRGGBB` 或 `#RRGGBBAA`。
 - 26 核心 token 必须全部提供；可选 10 个画布辅助 token。
 - 对比度门槛与应用一致：正文/次级文字/三级文字/品牌文字/错误文字/成功状态 ≥4.5:1（`base: "hc"` 时正文 ≥7:1），实心按钮/错误按钮上的文字 ≥4.5:1。
-- `id` 为稳定小写 slug（`[a-z0-9-]`，最长 48 位），与目录名一致；升级只改 `version`/`updatedAt`，不改 `id`。
+- `id` 为稳定小写 slug（`[a-z0-9-]`，最长 48 位），与目录名一致；保留 `system`/`dark`/`light`/`hc` 与 `custom-*` 前缀；升级只改 `version`/`updatedAt`，不改 `id`。
+- 元数据非空且规范：`description`/`author.name`/`license` 去空白后不能为空；`author.url` 仅 https；`tags` 去空白后非空且不重复；`updatedAt` 为真实日期 `YYYY-MM-DD`。
 - 不允许 `background`/`homeBackground`（背景图只存本机）；不允许符号链接与多余文件。
 - `preview.png` 必须是 512×320 PNG。
 - 提交的改动会在 GitHub Actions 上自动跑同一校验。

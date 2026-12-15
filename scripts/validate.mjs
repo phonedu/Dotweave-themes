@@ -10,16 +10,18 @@ import {
   INDEX_PATH,
   PREVIEW_HEIGHT,
   PREVIEW_WIDTH,
+  RESERVED_IDS,
   ROOT,
   SCHEMA_PATH,
   buildIndexEntry,
   buildIndexObject,
   contrastFailures,
   inspectThemeDir,
+  metadataErrors,
   readPngSize,
   readSchema,
   serializeIndex,
-  themeDirs,
+  themeEntries,
   validateSchema,
 } from "./lib.mjs";
 
@@ -34,10 +36,27 @@ const schema = readSchema();
 const entries = [];
 const seenIds = new Map();
 
-for (const id of themeDirs()) {
+for (const entry of themeEntries()) {
+  const id = entry.name;
   const prefix = `themes/${id}`;
+  if (entry.symlink) {
+    fail(`${prefix}: symlinks are not allowed`);
+    continue;
+  }
+  if (!entry.directory) {
+    fail(`${prefix}: unexpected entry under themes/ (only theme directories are allowed)`);
+    continue;
+  }
   if (!ID_PATTERN.test(id)) {
     fail(`${prefix}: directory name must be a lowercase slug ([a-z0-9-], max 48)`);
+    continue;
+  }
+  if (RESERVED_IDS.has(id)) {
+    fail(`${prefix}: reserved theme id (system, dark, light and hc are built in and cannot be repository themes)`);
+    continue;
+  }
+  if (id.startsWith("custom-")) {
+    fail(`${prefix}: theme id must not start with custom- (reserved for local themes)`);
     continue;
   }
   const inspected = inspectThemeDir(id);
@@ -45,11 +64,19 @@ for (const id of themeDirs()) {
     fail(`${prefix}: ${inspected.error}`);
     continue;
   }
+  let badFile = false;
   for (const file of inspected.files) {
-    if (file.symlink) fail(`${prefix}/${file.name}: symlinks are not allowed`);
-    else if (file.directory) fail(`${prefix}/${file.name}: nested directories are not allowed`);
-    else if (!ALLOWED_THEME_FILES.has(file.name)) fail(`${prefix}/${file.name}: unexpected file (allowed: theme.json, preview.png, README.md)`);
+    if (file.symlink) {
+      fail(`${prefix}/${file.name}: symlinks are not allowed`);
+      badFile = true;
+    } else if (file.directory) {
+      fail(`${prefix}/${file.name}: nested directories are not allowed`);
+      badFile = true;
+    } else if (!ALLOWED_THEME_FILES.has(file.name)) {
+      fail(`${prefix}/${file.name}: unexpected file (allowed: theme.json, preview.png, README.md)`);
+    }
   }
+  if (badFile) continue;
 
   const themePath = path.join(ROOT, "themes", id, "theme.json");
   if (!existsSync(themePath)) {
@@ -66,8 +93,13 @@ for (const id of themeDirs()) {
   for (const message of validateSchema(schema, schema, theme)) {
     fail(`${prefix}/theme.json ${message}`);
   }
+  for (const message of metadataErrors(theme)) {
+    fail(`${prefix}/theme.json: ${message}`);
+  }
   if (typeof theme.id !== "string" || !ID_PATTERN.test(theme.id)) {
     fail(`${prefix}/theme.json: invalid id ${JSON.stringify(theme.id)}`);
+  } else if (RESERVED_IDS.has(theme.id) || theme.id.startsWith("custom-")) {
+    fail(`${prefix}/theme.json: reserved id ${theme.id}`);
   } else if (theme.id !== id) {
     fail(`${prefix}/theme.json: id ${theme.id} must match its directory name ${id}`);
   }

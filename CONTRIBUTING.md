@@ -7,8 +7,8 @@
 1. 复制一个现有主题目录，命名为新的稳定 slug：`themes/<id>/`，例如 `themes/sunset/`。
 2. 编辑 `theme.json`：
    - `schemaVersion` 固定为 `1`。
-   - `id` 与目录名一致，使用小写字母、数字与连字符（`^[a-z0-9][a-z0-9-]{0,47}$`）；发布后不要改 `id`，升级只改 `version` 与 `updatedAt`。
-   - `name` ≤60 字；`description` ≤140 字；`author` 为 `{ name, url? }`（`url` 必须是 https）；`license` 为 SPDX 表达式，省略时默认 `Apache-2.0`；`version` 语义化版本（如 `1.2.0`）；`updatedAt` 为 `YYYY-MM-DD`。
+   - `id` 与目录名一致，使用小写字母、数字与连字符（`^[a-z0-9][a-z0-9-]{0,47}$`）；不能是保留 id（`system`/`dark`/`light`/`hc`）或以 `custom-` 开头；发布后不要改 `id`，升级只改 `version` 与 `updatedAt`。
+   - `name` ≤60 字；`description` ≤140 字且非空；`author` 为 `{ name, url? }`（`url` 必须是 https）；`license` 为 SPDX 表达式，省略时默认 `Apache-2.0`；`version` 语义化版本（如 `1.2.0`）；`updatedAt` 为真实日期 `YYYY-MM-DD`；`tags` 去掉首尾空白后非空且不重复。
    - `base` 为 `dark`、`light` 或 `hc`；`hc` 的正文对比度门槛为 7:1。
    - `colors` 提供全部 26 个核心 token，颜色用 `#RRGGBB` 或 `#RRGGBBAA`；可选提供 10 个画布辅助 token。
    - `options` 可选：`shadowStrength`（0–1）、`blur`（0–48 整数）、`panelAlpha`（0.5–1）、`lineStrength`（0–1）。
