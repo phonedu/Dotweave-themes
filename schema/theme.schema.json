@@ -51,8 +51,8 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 64,
-      "default": "Apache-2.0",
-      "description": "SPDX license expression; omitted means Apache-2.0."
+      "default": "MPL-2.0",
+      "description": "SPDX license expression; omitted means MPL-2.0."
     },
     "version": {
       "type": "string",

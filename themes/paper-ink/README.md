@@ -5,7 +5,7 @@
 - base：light
 - version：1.0.0
 - author：Dotweave
-- license：Apache-2.0
+- license：MPL-2.0
 - tags：paper, light, warm
 
 ![preview](preview.png)

@@ -2,7 +2,7 @@
   "name": "dotweave-themes",
   "private": true,
   "version": "1.0.0",
-  "license": "Apache-2.0",
+  "license": "MPL-2.0",
   "description": "Theme repository for Dotweave (点织)",
   "scripts": {
     "validate": "node scripts/validate.mjs",

@@ -11,7 +11,7 @@ export const SCHEMA_PATH = path.join(ROOT, "schema", "theme.schema.json");
 export const INDEX_PATH = path.join(ROOT, "index.json");
 export const PREVIEW_WIDTH = 512;
 export const PREVIEW_HEIGHT = 320;
-export const DEFAULT_LICENSE = "Apache-2.0";
+export const DEFAULT_LICENSE = "MPL-2.0";
 export const ID_PATTERN = /^[a-z0-9][a-z0-9-]{0,47}$/;
 
 export const CORE_TOKENS = [

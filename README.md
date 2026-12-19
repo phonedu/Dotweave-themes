@@ -19,12 +19,12 @@
 
 | id | 名称 | base | 版本 | 许可 |
 |---|---|---|---|---|
-| [`retro-print`](themes/retro-print/theme.json) | 复古印刷 | hc | 1.0.0 | Apache-2.0 |
-| [`paper-ink`](themes/paper-ink/theme.json) | 纸墨 | light | 1.0.0 | Apache-2.0 |
-| [`midnight-blue`](themes/midnight-blue/theme.json) | 午夜蓝 | dark | 1.0.0 | Apache-2.0 |
-| [`forest`](themes/forest/theme.json) | 森林 | dark | 1.0.0 | Apache-2.0 |
-| [`steamwave`](themes/steamwave/theme.json) | 蒸汽波 | dark | 1.0.0 | Apache-2.0 |
-| [`mono-slate`](themes/mono-slate/theme.json) | 单色石板 | light | 1.0.0 | Apache-2.0 |
+| [`retro-print`](themes/retro-print/theme.json) | 复古印刷 | hc | 1.0.0 | MPL-2.0 |
+| [`paper-ink`](themes/paper-ink/theme.json) | 纸墨 | light | 1.0.0 | MPL-2.0 |
+| [`midnight-blue`](themes/midnight-blue/theme.json) | 午夜蓝 | dark | 1.0.0 | MPL-2.0 |
+| [`forest`](themes/forest/theme.json) | 森林 | dark | 1.0.0 | MPL-2.0 |
+| [`steamwave`](themes/steamwave/theme.json) | 蒸汽波 | dark | 1.0.0 | MPL-2.0 |
+| [`mono-slate`](themes/mono-slate/theme.json) | 单色石板 | light | 1.0.0 | MPL-2.0 |
 
 每个主题目录包含：
 
@@ -56,6 +56,6 @@ npm run build:index   # 修改主题后重新生成 index.json
 
 ## 许可
 
-仓库与默认主题采用 [Apache-2.0](LICENSE)。贡献指南见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+仓库与默认主题采用 [MPL-2.0](LICENSE)。贡献指南见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 主题是 Dotweave 的界面配色数据，不包含应用代码；Dotweave 本身见 <https://github.com/phonedu/Dotweave>。
